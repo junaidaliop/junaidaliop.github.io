@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: 31 publications, 28 indexed in the WoS Core Collection.
+description: 32 publications, 28 indexed in the WoS Core Collection.
 nav: true
 nav_order: 2
 ---
@@ -26,7 +26,7 @@ nav_order: 2
     </div>
     <div class="scholar-divider"></div>
     <div class="scholar-stat">
-      <span class="scholar-number">31</span>
+      <span class="scholar-number">32</span>
       <span class="scholar-label">Publications</span>
     </div>
     <div class="scholar-divider"></div>
