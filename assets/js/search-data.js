@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "31 publications, 28 indexed in the WoS Core Collection.",
+          description: "32 publications, 28 indexed in the WoS Core Collection.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -81,6 +81,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-published-in-journal-of-industrial-information-integration-a-nonlinear-fractional-malware-transmission-model-for-industrial-cyber-physical-systems-with-dual-infection-rates-my-4th-paper-in-a-journal-with-impact-factor-above-10-and-my-2nd-in-jiii",
           title: 'Published in Journal of Industrial Information Integration: a nonlinear fractional malware transmission model...',
+          description: "",
+          section: "News",},{id: "news-published-in-international-journal-of-numerical-methods-for-heat-amp-amp-fluid-flow-a-machine-learning-knowledge-driven-multi-layered-autoregressive-exogenous-neuroarchitecture-for-thermal-conductivity-enhancement-of-an-eyring-powell-nanofluid-system-in-renewable-energy-solar-ships",
+          title: 'Published in International Journal of Numerical Methods for Heat &amp;amp;amp; Fluid Flow: a...',
           description: "",
           section: "News",},{id: "projects-isic-2024-slice-3d",
           title: 'ISIC-2024 SLICE-3D',
