@@ -23,11 +23,11 @@ latest_posts:
   enabled: false
 ---
 
-I am **Muhammad Junaid Ali Asif Raja**, a Machine Learning Researcher at the **National Yunlin University of Science and Technology (YunTech)**, Taiwan, advised by [Prof. Chuan-Yu Chang](https://mipl.yuntech.edu.tw/) and mentored by [Prof. Muhammad Asif Zahoor Raja](https://scholar.google.com/citations?user=g0-jYpcAAAAJ&hl=en).
+I am **Muhammad Junaid Ali Asif Raja**, a Machine Learning Researcher at the **National Yunlin University of Science and Technology (YunTech)**, Taiwan, advised by [Prof. Wen-Fong Wang](https://eb201wwf.site/wordpress/) and mentored by [Prof. Muhammad Asif Zahoor Raja](https://scholar.google.com/citations?user=g0-jYpcAAAAJ&hl=en).
 
 I am a Direct PhD student, having transitioned from the Master's program in September 2025. I hold a Bachelor's degree in Electrical Engineering from [**SEECS, NUST**](https://seecs.nust.edu.pk/), Islamabad, where I was advised by [Prof. Faisal Shafait](https://scholar.google.com/citations?user=o9RCNZYAAAAJ&hl=en) and [Prof. Adnan Ul-Hasan](https://scholar.google.com/citations?user=U5-TXNAAAAAJ&hl=en), and affiliated with the [**TUKL-DLL Lab, NCAI**](https://dll.seecs.nust.edu.pk/).
 
-I am working on **Fractional Deep Learning**. I build **intelligent neural surrogates**, mostly data-driven autoregressive emulators, for fractional-order nonlinear dynamical systems, and my thesis designs surrogate networks that reconstruct the dynamics of neuronal systems. A related thread uses fractional calculus to improve deep learning optimization, with the goal of faster large language model training.
+I am working at the intersection of **scientific machine learning and fractional calculus**, in both directions. I build **intelligent neural surrogates**, mostly data-driven autoregressive emulators, for fractional-order nonlinear dynamical systems, and my thesis designs surrogate networks that reconstruct the dynamics of neuronal systems. A related thread uses fractional calculus to improve deep learning optimization, with the goal of faster large language model training.
 
 I have authored **32 publications**, 28 of them indexed in the WoS Core Collection, in journals such as *Chaos, Solitons & Fractals*, *Water Research*, *IEEE Transactions on Computational Biology and Bioinformatics*, *Nonlinear Dynamics*, and *Engineering Applications of Artificial Intelligence*. I am a member of the **Phi Tau Phi Scholastic Honor Society** (top 2% of graduate master's students).
 

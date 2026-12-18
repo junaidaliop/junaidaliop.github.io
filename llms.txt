@@ -4,7 +4,7 @@ sitemap: false
 ---
 # Muhammad Junaid Ali Asif Raja
 
-> Machine Learning Researcher and Direct PhD student at National Yunlin University of Science and Technology, Taiwan. Works on Fractional Machine Learning / Deep Learning: intelligent neural surrogates for nonlinear and fractional-order dynamical systems, fractional-calculus-inspired deep learning optimization, and physics-informed neural networks for fractional systems. 32 publications, 28 indexed in the WoS Core Collection (h-index 11, 296 Google Scholar citations). Author of zij, a reference library cataloguing 740 deep learning optimization algorithms across 11 categories with 100+ PyTorch implementations.
+> Machine Learning Researcher and Direct PhD student at National Yunlin University of Science and Technology, Taiwan. Works on scientific machine learning and fractional calculus, in both directions: intelligent neural surrogates for nonlinear and fractional-order dynamical systems, fractional-calculus-inspired deep learning optimization, and physics-informed neural networks for fractional systems. 32 publications, 28 indexed in the WoS Core Collection (h-index 11, 296 Google Scholar citations). Author of zij, a reference library cataloguing 740 deep learning optimization algorithms across 11 categories with 100+ PyTorch implementations.
 
 ## About
 
@@ -27,7 +27,7 @@ sitemap: false
 
 ## Research focus
 
-Most of this work sits under one umbrella, Fractional Machine Learning / Deep Learning: machine-learning methods that model, solve, or are inspired by fractional-order systems and fractional calculus.
+Most of this work sits under one umbrella, scientific machine learning and fractional calculus, in both directions: neural networks that model and solve fractional-order systems, and fractional calculus used inside deep learning optimization and architectures.
 
 - Intelligent neural surrogates for nonlinear and fractional-order dynamical systems
 - Physics-informed neural networks (PINNs)
@@ -45,7 +45,8 @@ Chaos, Solitons & Fractals · Water Research · IEEE Transactions on Computation
 ## Affiliation
 
 - Direct PhD Student, Dept. of Computer Science and Information Engineering, National Yunlin University of Science and Technology (YunTech), Yunlin, Taiwan.
-- Supervisor: Prof. Chuan-Yu Chang (MIPL Lab).
+- Supervisor: Prof. Wen-Fong Wang (E-Health Informatics and System Lab).
+- Collaborator: Prof. Chuan-Yu Chang (MIPL Lab).
 - Research mentor: Prof. Muhammad Asif Zahoor Raja.
 - Alumnus: School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan.
 

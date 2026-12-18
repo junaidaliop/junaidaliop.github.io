@@ -7,7 +7,7 @@ cv:
   summary: |
     **Direct PhD in Computer Science** at National Yunlin University of Science and Technology (YunTech), Taiwan. Machine Learning Researcher.
 
-    - Fractional Deep Learning
+    - Scientific Machine Learning and Fractional Calculus
     - Intelligent neural surrogates for fractional-order dynamical systems
     - Fractional-calculus-inspired deep learning optimization
     - 32 publications, 28 indexed in the WoS Core Collection (h-index 11, 296 Google Scholar citations)
@@ -31,7 +31,7 @@ cv:
         end_date: Present
         highlights:
           - "Selected for Direct PhD program (Sept 2025)"
-          - "Supervisor: Prof. Chuan-Yu Chang"
+          - "Supervisor: Prof. Wen-Fong Wang"
 
       - institution: National University of Sciences and Technology (NUST)
         location: Islamabad, Pakistan
@@ -77,10 +77,16 @@ cv:
           - "Lean"
 
     Research Collaborators:
-      - name: Prof. Chuan-Yu Chang
+      - name: Prof. Wen-Fong Wang
         icon: fa-solid fa-user-tie
         reference: >
           PhD supervisor. National Yunlin University of Science and Technology.
+          <a href="https://eb201wwf.site/wordpress/" target="_blank">E-Health Informatics and System Lab</a>
+
+      - name: Prof. Chuan-Yu Chang
+        icon: fa-solid fa-user-tie
+        reference: >
+          Collaborator. National Yunlin University of Science and Technology.
           <a href="https://mipl.yuntech.edu.tw/" target="_blank">MIPL Lab</a>
 
       - name: Prof. Muhammad Asif Zahoor Raja
