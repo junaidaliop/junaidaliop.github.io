@@ -149,6 +149,13 @@
   font-family: 'Fira Code', monospace;
   font-size: 0.75rem;
   letter-spacing: 0.5px;
+  /* Long journal names wrap inside the badge instead of overflowing it */
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+  line-height: 1.35;
 }
 
 /* ============================================================================
